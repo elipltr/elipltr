@@ -1,16 +1,19 @@
-## Hi there 👋
+# Elipltr
 
-<!--
-**elipltr/elipltr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en informatique · Curieux par défaut, précis par habitude.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Ce sur quoi je travaille
+
+- **[Projet à venir]** — description courte
+- **[Projet à venir]** — description courte
+
+---
+
+### Statistiques
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=elipltr&show_icons=true&theme=default&hide_border=true&count_private=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elipltr&layout=compact&theme=default&hide_border=true" height="150" />
+</p>
